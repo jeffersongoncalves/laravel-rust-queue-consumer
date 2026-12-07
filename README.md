@@ -2,6 +2,10 @@
 
 # Laravel Rust Queue Consumer
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-queue-consumer?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-queue-consumer/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-queue-consumer/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-queue-consumer/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-queue-consumer?style=flat-square)](LICENSE.md)
+
 A `hub` queue driver for [Laravel for Rust](https://laravel.com/rust): jobs dispatched to the `hub` connection are POSTed to a queue hub instead of a database, Redis or SQS. The hub keeps them, and runs each one when it's due by starting the app once for that job.
 
 - **Push:** `POST <hub>/api/jobs` with `X-Laravel-Queue-Token` and `{slug, path, queue, delay, payload}`, retrying connection errors.
