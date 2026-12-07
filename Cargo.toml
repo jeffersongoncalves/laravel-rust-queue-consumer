@@ -1,0 +1,17 @@
+[package]
+name = "laravel-rust-queue-consumer"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Queue driver for Laravel for Rust that hands jobs to a queue hub over HTTP; the hub runs each job back through queue:work"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-queue-consumer"
+keywords = ["laravel", "queue", "driver", "hub", "jobs"]
+
+[dependencies]
+laravel-rust = { version = "0.2.0", default-features = false }
+base64 = "0.22"
+serde_json = "1"
+
+[dev-dependencies]
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
