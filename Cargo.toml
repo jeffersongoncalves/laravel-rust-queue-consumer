@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-queue-consumer"
+name = "jeffersongoncalves-laravel-rust-queue-consumer"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "Queue driver for Laravel for Rust that hands jobs to a queue hub 
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-queue-consumer"
 keywords = ["laravel", "queue", "driver", "hub", "jobs"]
+
+[lib]
+name = "laravel_rust_queue_consumer"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false }
