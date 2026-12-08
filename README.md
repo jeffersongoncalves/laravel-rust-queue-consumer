@@ -20,7 +20,7 @@ Rust port of [jeffersongoncalves/laravel-queue-consumer](https://github.com/jeff
 
 ```toml
 [dependencies]
-laravel-rust-queue-consumer = { git = "https://github.com/jeffersongoncalves/laravel-rust-queue-consumer" }
+laravel-rust-queue-consumer = "0.1"
 ```
 
 ```rust
